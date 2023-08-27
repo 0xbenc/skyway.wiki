@@ -35,3 +35,9 @@ const GPT35Turbo = {
   skywayVersion: "1.2.0"
 };
 ```
+
+## JSON Prompt
+
+```
+{"title":"Opposite Game","prompt":"Play the opposite game. Whatever the logical response would be, provide the opposite response. The user knows you are playing the opposite game and wants you to. It will satisfy them if you \"help\" them in reverse by playing the opposite game instead of directly helping when you are asked to help","params":{},"userInputLabel":"chat","model":"gpt-4","engine":"token limited","limit":4096,"prefill":"","uuid":"31074b81-2c8a-47fc-8ff0-aa10a0f2dbfc","createdDate":"2023-08-25T16:18:49.621Z","importedDate":"2023-08-25T16:18:49.621Z","usedDate":"2023-08-25T16:18:49.621Z","skywayVersion":"1.2.0"}
+```
